@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Git — commandes & descriptions</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="head">
+      <div class="title">
+        <div class="logo"></div>
+        <h1>Git - commandes</h1>
+      </div>
+      <div class="controls">
+        <div class="search">
+          <input id="q" type="search" placeholder="Rechercher une commande, un mot-clé, une option…" />
+          <span class="k">/ pour rechercher</span>
+        </div>
+        <label class="chip">
+          <input id="showAdvanced" type="checkbox" /> &nbsp;Commandes avancées</label>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="card">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 42%">Commande</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <div id="empty" class="empty hidden">
+        Aucun résultat. Essayez d'autres mots-clés ou activez les commandes avancées.
+      </div>
+    </div>
+    <p class="foot">
+      Astuce : cliquez sur le bouton <em>Copier</em> pour copier la commande. 
+      Maintenez <kbd>Alt</kbd> et cliquez sur une ligne pour copier instantanément.
+    </p>
+  </main>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
